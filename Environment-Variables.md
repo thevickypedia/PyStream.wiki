@@ -1,7 +1,7 @@
 
-Environment variables are loaded from a `.env` file and validated using `pydantic`
+Environment variables can be loaded from a `.env` file. All env vars are validated using `pydantic`
 
-> PyStream supports custom filename for `.env` file source.<br>
+> PyStream supports custom filename to load the env vars.<br>
 > All environment variables are case insensitive.
 
 <details>
